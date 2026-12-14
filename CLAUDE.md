@@ -20,7 +20,8 @@ The descriptive filenames are intentional. Their current roles are:
 | --- | --- |
 | `dist/manifest.json` | Extension metadata, permissions, and entry-point wiring |
 | `dist/background.js` | Background service worker; Hermes transport, connection and approval state, native host calls, and wallet request routing |
-| `dist/content-recall.js` | Selection panel content script (isolated world) |
+| `dist/content-recall.js` | Selection panel loader content script (isolated world) |
+| `dist/content-recall-panel.js` | Selection panel UI, injected on demand by the background worker via `chrome.scripting.executeScript` |
 | `dist/content-web3.js` | Isolated-world Web3 bridge |
 | `dist/injected-provider.js` | Main-world Web3 provider |
 | `dist/popup.html`, `dist/popup.js`, `dist/popup.css` | Popup application |

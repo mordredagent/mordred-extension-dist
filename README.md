@@ -157,7 +157,9 @@ request is approved.
 - `dist/src/sign/index.html`, `dist/sign.js`, `dist/sign.css` — wallet approval
   window
 - `dist/background.js` — background service worker
-- `dist/content-recall.js` — the selection panel
+- `dist/content-recall.js` — the selection panel loader (content script)
+- `dist/content-recall-panel.js` — the selection panel UI, injected on demand
+  by the background worker
 - `dist/content-web3.js`, `dist/injected-provider.js` — Web3 bridge and provider
 - `dist/icons/` — extension icons
 - `scripts/package-chrome-web-store.sh` — validated Chrome Web Store ZIP
