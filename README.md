@@ -7,7 +7,7 @@ This repository contains compiled, minified, non-obfuscated output only. It has
 no source code, package manifest, or local build command; the source lives in
 the private `mordredagent/mordred-extension` repository.
 
-Current version: **0.3.0**
+Current version: **0.3.1**
 
 ## What it does
 
@@ -27,7 +27,7 @@ Current version: **0.3.0**
   pages. Sites must request access, and sensitive wallet actions are shown in a
   separate approval window before Hermes signs them. Wallet signing keys stay
   on the Hermes side.
-- The interface is available in 25 languages and follows the browser's
+- The interface is available in 20 languages and follows the browser's
   language.
 
 Slack and Discord channel encryption is no longer part of this extension
@@ -94,7 +94,7 @@ Chrome Web Store accepts a ZIP archive, not an individual JavaScript file. Run:
 The script reads the version from `dist/manifest.json` and creates:
 
 ```text
-release/mordred-extension-0.3.0.zip
+release/mordred-extension-0.3.1.zip
 ```
 
 To choose another output path, pass a `.zip` path relative to the repository or
