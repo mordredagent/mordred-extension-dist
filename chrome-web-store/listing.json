@@ -12,7 +12,7 @@
       "label": "English"
     },
     "category": "Tools",
-    "description": "Mordred connects your browser to the Mordred-Hermes agent on your own Mac: chat with it, find what you did before, and approve Web3 wallet requests.\n\nUse Mordred to:\n• Connect to the Hermes on your Mac by just opening the popup (admitted once with Touch ID).\n• Chat with Hermes and search the conversations and mail it has imported, by topic and event.\n• Select text on a page to see related conversations, recommendations and a local translation from Hermes.\n• Review website connection and signing requests before they are sent to Hermes.\n• Keep wallet signing operations and private keys on the Hermes side.\n\nMordred requires Mordred-Hermes, installed on the Mac with Mordred.pkg. The interface is available in 20 languages.",
+    "description": "Mordred connects your browser to the Mordred-Hermes agent on your own Mac. Chat with it, find what you did before, and approve Web3 wallet requests.\n\nUse Mordred to:\n\n• Connect to Hermes on your Mac simply by opening the popup, with a one-time Touch ID authorization.\n• Chat with Hermes and search imported conversations and emails by topic and event.\n• Select text on a webpage to see related conversations, recommendations, and local translations from Hermes.\n• Review website connection and signing requests before they are sent to Hermes.\n• Keep wallet signing operations and private keys on the Hermes side.\n\nMordred requires Mordred-Hermes, installed on your Mac using Mordred.pkg. The interface is available in 20 languages.",
     "officialUrl": null,
     "homepageUrl": "https://github.com/mordredagent/mordred-extension-dist",
     "supportUrl": "https://github.com/mordredagent/mordred-extension-dist/issues",
