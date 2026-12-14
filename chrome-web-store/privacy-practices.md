@@ -17,7 +17,7 @@ wallet connection and signing requests.
 | --- | --- |
 | `nativeMessaging` | Ask the native host `com.mordred.hermes` (registered by the Mordred-Hermes installer) for the local Hermes address and for the ticket that lets Hermes raise its Touch ID approval for this extension only. |
 | `activeTab` | Attach the current tab's address to a chat message when that setting is on (off by default). |
-| `scripting` | After install or update, add the packaged selection-panel script to tabs that were already open. |
+| `scripting` | Inject the packaged selection panel into a tab when the user selects text there, and after install or update add the packaged selection-panel script to tabs that were already open. |
 | `alarms` | Schedule background reconnect and housekeeping work for the Hermes connection. |
 | `http://localhost/*`, `http://127.0.0.1/*` | Communicate with the user's local Mordred-Hermes gateway on the port its installer chose (47711 by default). |
 | All HTTP and HTTPS pages (content script) | The selection panel: after the user selects text, send it to the local Hermes and show related results. |
