@@ -6,7 +6,7 @@ and the Dashboard's current definitions before saving or certifying anything.
 
 ## Single purpose draft
 
-Mordred connects the browser to the user's own Mordred-Hermes agent on their
+Mordred connects the browser to the user's own hermes-mordred agent on their
 Mac: chat with it, look up related past conversations and mail it holds
 (including for text the user selects on a page), and review and approve Web3
 wallet connection and signing requests.
@@ -15,11 +15,11 @@ wallet connection and signing requests.
 
 | Permission or host access | Current purpose |
 | --- | --- |
-| `nativeMessaging` | Ask the native host `com.mordred.hermes` (registered by the Mordred-Hermes installer) for the local Hermes address and for the ticket that lets Hermes raise its Touch ID approval for this extension only. |
+| `nativeMessaging` | Ask the native host `com.mordred.hermes_mordred` (registered by the hermes-mordred installer) for the local Hermes address and for the ticket that lets Hermes raise its Touch ID approval for this extension only. |
 | `activeTab` | Attach the current tab's address to a chat message when that setting is on (off by default). |
 | `scripting` | Inject the packaged selection panel into a tab when the user selects text there, and after install or update add the packaged selection-panel script to tabs that were already open. |
 | `alarms` | Schedule background reconnect and housekeeping work for the Hermes connection. |
-| `http://localhost/*`, `http://127.0.0.1/*` | Communicate with the user's local Mordred-Hermes gateway on the port its installer chose (47711 by default). |
+| `http://localhost/*`, `http://127.0.0.1/*` | Communicate with the user's local hermes-mordred gateway on the port its installer chose (47711 by default). |
 | All HTTP and HTTPS pages (content script) | The selection panel: after the user selects text, send it to the local Hermes and show related results. |
 | All HTTPS pages and localhost development pages | Make the Mordred Web3 provider available to dapps and relay user-approved wallet requests. A site is not wallet-connected until the user approves it. |
 

@@ -12,7 +12,7 @@ Dashboard and keep both sides aligned.
 | Publisher | `INTMAX` |
 | Extension ID | `hjdjaknfdfcmlndipbcoflplecpofdbl` |
 | Dashboard status | Published - public (0.2.8); 0.3.1 pending review (submitted 2026-12-14) |
-| Prepared package version | `0.3.1` |
+| Prepared package version | `0.4.0` |
 | Default listing language | English (`en`) |
 | Category | Tools |
 

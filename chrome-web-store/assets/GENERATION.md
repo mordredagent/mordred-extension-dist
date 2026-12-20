@@ -64,7 +64,7 @@ Marquee promo tile:
 - `LOCAL AGENT · ENCRYPTED CHANNELS · WEB3 APPROVALS`
 - `MORDRED`
 - `FAIL-CLOSED BY DEFAULT`
-- `Secure browser bridge to your local Mordred-Hermes agent.`
+- `Secure browser bridge to your local hermes-mordred agent.`
 
 ## Screenshots are separate
 

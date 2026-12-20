@@ -6,7 +6,7 @@
 
 ## Summary
 
-Mordred is a bridge between your browser and **your own Mordred-Hermes agent
+Mordred is a bridge between your browser and **your own hermes-mordred agent
 on your Mac**. Its single purpose is to let you work with that local agent from
 the browser: chat with it, look up related past conversations and mail it
 holds (including for text you select on a page), and review and approve Web3
@@ -15,7 +15,7 @@ wallet connection and signing requests before they are forwarded to it.
 Mordred is local-first. The data it handles is exchanged only with **your own
 Hermes agent**: on your Mac over `http://127.0.0.1` / `http://localhost`, or at
 another Hermes address you enter yourself. It also talks to the web pages you
-use it on, and to the Mordred native host that the Mordred-Hermes installer
+use it on, and to the Mordred native host that the hermes-mordred installer
 registers on your Mac. **INTMAX does not operate a server that receives your
 content, and the extension sends no analytics, telemetry, or usage data to
 INTMAX or any third party.**
@@ -59,7 +59,7 @@ behavioral activity (clicks, keystrokes, mouse movement, or scroll).
 - No wallet connection or signature is exposed to a site until **you explicitly
   approve** it in Mordred.
 - What your Hermes agent does with data, for example storing imported mail or
-  using an AI model you chose, is governed by the Mordred-Hermes software on
+  using an AI model you chose, is governed by the hermes-mordred software on
   your Mac. It is not part of this extension.
 
 ## Data sharing

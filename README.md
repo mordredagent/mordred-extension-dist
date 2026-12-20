@@ -7,13 +7,13 @@ This repository contains compiled, minified, non-obfuscated output only. It has
 no source code, package manifest, or local build command; the source lives in
 the private `mordredagent/mordred-extension` repository.
 
-Current version: **0.3.1**
+Current version: **0.4.0**
 
 ## What it does
 
-- Connects by itself to the **Mordred-Hermes** agent on this Mac: opening the
+- Connects by itself to the **hermes-mordred** agent on this Mac: opening the
   popup is enough. The Mac installer (`Mordred.pkg`) registers a native
-  messaging host (`com.mordred.hermes`) that tells the extension where Hermes
+  messaging host (`com.mordred.hermes_mordred`) that tells the extension where Hermes
   listens. A new browser is admitted once, with Touch ID on the Mac, after
   checking that the Mac and the popup show the same code.
 - Chat with Hermes, and search what you did before: conversations and mail
@@ -36,11 +36,14 @@ Slack and Discord channel encryption is no longer part of this extension
 ## Requirements
 
 - A Chromium-based browser (Chrome, Brave, Arc, Edge).
-- Mordred-Hermes on a Mac with Apple silicon, installed with `Mordred.pkg`.
+- hermes-mordred on a Mac with Apple silicon, installed with `Mordred.pkg`.
   The installer registers the native messaging host for Brave and Chrome, so
   the extension finds Hermes on its own (by default
   `ws://127.0.0.1:47711/ext`; the installer moves to a free port in
   47714–47799 if that one is taken).
+- hermes-mordred 0.4.0a1 or later. Earlier releases register the host as
+  `com.mordred.hermes`, which this version does not ask for: without the new
+  host it cannot find Hermes or have a new browser approved.
 - A Hermes on another computer can still be added by typing its address in the
   popup.
 
@@ -69,7 +72,7 @@ further step.
 The approval is only raised for this extension: the native host gives the
 extension a ticket for that code, and Hermes refuses an approval request
 without it. Unpacked development builds have another extension ID, which has
-to be added on the Mac (see the Mordred-Hermes installer documentation).
+to be added on the Mac (see the hermes-mordred installer documentation).
 
 ## Update an existing installation
 
@@ -94,7 +97,7 @@ Chrome Web Store accepts a ZIP archive, not an individual JavaScript file. Run:
 The script reads the version from `dist/manifest.json` and creates:
 
 ```text
-release/mordred-extension-0.3.1.zip
+release/mordred-extension-0.4.0.zip
 ```
 
 To choose another output path, pass a `.zip` path relative to the repository or

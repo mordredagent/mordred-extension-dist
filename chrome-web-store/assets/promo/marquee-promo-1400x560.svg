@@ -50,7 +50,7 @@
     font-family="DM Sans Variable, DM Sans, Arial, Helvetica, sans-serif"
     font-size="22"
     letter-spacing="1"
-  >Secure browser bridge to your local Mordred-Hermes agent.</text>
+  >Secure browser bridge to your local hermes-mordred agent.</text>
   <rect x="1264" y="416" width="80" height="80" rx="8" fill="#5851ff" stroke="#7771ff" stroke-width="3"/>
   <path d="M1285 450 H1323 M1304 431 V469" stroke="#ffffff" stroke-width="3"/>
 </svg>

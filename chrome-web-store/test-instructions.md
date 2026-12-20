@@ -8,16 +8,16 @@ the Dashboard immediately before submission.
 ## Reviewer prerequisites
 
 - Chromium browser supported by Chrome Web Store review.
-- A Mac with Apple silicon where Mordred-Hermes is installed with
+- A Mac with Apple silicon where hermes-mordred is installed with
   `Mordred.pkg` (it registers the native host this extension uses), or a
-  reachable Mordred-Hermes gateway whose address the reviewer can type.
+  reachable hermes-mordred gateway whose address the reviewer can type.
 - A non-production Web3 test site and test wallet/network only if wallet signing
   must be exercised.
 
 ## Draft test flow
 
 1. Install Mordred and open its toolbar popup.
-2. On the Mac with Mordred-Hermes, confirm that the popup connects by itself
+2. On the Mac with hermes-mordred, confirm that the popup connects by itself
    and that the Mac shows a Touch ID approval with the same code as the popup.
    Approve it. (Without the Mac, enter the gateway address in the popup.)
 3. Send a chat message and confirm that it receives a response.
