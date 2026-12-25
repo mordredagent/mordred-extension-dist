@@ -7,20 +7,20 @@ and the Dashboard's current definitions before saving or certifying anything.
 ## Single purpose draft
 
 Mordred connects the browser to the user's own hermes-mordred agent on their
-Mac: chat with it, look up related past conversations and mail it holds
-(including for text the user selects on a page), and review and approve Web3
+Mac: chat with it, look up related past conversations and mail it holds and
+translate text (including text the user selects on a page), and review and approve Web3
 wallet connection and signing requests.
 
 ## Permission justification drafts
 
 | Permission or host access | Current purpose |
 | --- | --- |
-| `nativeMessaging` | Ask the native host `com.mordred.hermes_mordred` (registered by the hermes-mordred installer) for the local Hermes address and for the ticket that lets Hermes raise its Touch ID approval for this extension only. |
-| `activeTab` | Attach the current tab's address to a chat message when that setting is on (off by default). |
-| `scripting` | Inject the packaged selection panel into a tab when the user selects text there, and after install or update add the packaged selection-panel script to tabs that were already open. |
+| `nativeMessaging` | Ask the native host `com.mordred.hermes_mordred` (registered by the hermes-mordred installer) for the local Hermes address and for the ticket that lets Hermes raise its Touch ID approval for this extension only. On the user's click, start, restart or stop the local hermes-mordred server, or open its uninstall command in Terminal, where the user confirms it. |
+| `sidePanel` | Show Mordred's packaged page in the browser's side panel when the user clicks the toolbar icon. |
+| `scripting` | Inject the packaged selection panel into a tab when the user turned it on and selects text there, and after install or update add the packaged selection-panel script to tabs that were already open. |
 | `alarms` | Schedule background reconnect and housekeeping work for the Hermes connection. |
 | `http://localhost/*`, `http://127.0.0.1/*` | Communicate with the user's local hermes-mordred gateway on the port its installer chose (47711 by default). |
-| All HTTP and HTTPS pages (content script) | The selection panel: after the user selects text, send it to the local Hermes and show related results. |
+| All HTTP and HTTPS pages (content script) | The selection panel (off by default): after the user turned it on and selects text, send it to the local Hermes and show related results. The same host access lets the side panel read the current tab's address for a chat message when that setting is on (off by default). |
 | All HTTPS pages and localhost development pages | Make the Mordred Web3 provider available to dapps and relay user-approved wallet requests. A site is not wallet-connected until the user approves it. |
 
 Persistent local state is stored in extension-scoped IndexedDB. IndexedDB does
@@ -35,11 +35,14 @@ submission time:
 - Personal communications: Hermes chat, plus the imported conversations and
   mail that Hermes returns for a search or a selection.
 - Authentication information: the browser's device key for Hermes, and the
-  sign-in details typed in the popup for an import (Gmail app password, Telegram
-  phone number, login code and password). These are sealed and passed to
+  sign-in details typed in the side panel for an import (Gmail app password, Telegram
+  phone number, login code and password), and a Venice API key when the user
+  runs the chat on a Venice model. These are sealed and passed to
   Hermes, not stored by the extension.
 - Financial and payment information: wallet addresses, networks, transaction
   requests, and signature requests handled for Web3 functionality.
+- Text the user types in the search field (sent to the local Hermes to search
+  or translate).
 - Website content: text the user selects on a page (sent to the local Hermes),
   the current tab's address when the user enabled it, and dapp request data.
 - User activity: connected-site origins and user-initiated wallet RPC actions,
@@ -56,6 +59,31 @@ submission time:
   allowed, and only when the calling process is a signed Brave or Chrome.
 - The package is minified but not obfuscated. Minification is not a privacy or
   security control.
+
+## 0.5.0 changes to revalidate (2026-12-25)
+
+Compared with 0.4.1:
+
+- Added the `sidePanel` permission: the toolbar icon opens the side panel
+  instead of a popup.
+- Removed the `activeTab` permission. The current tab's address, attached to a
+  chat message only when the user turned that setting on, is now read through
+  the existing HTTP/HTTPS host access.
+- `minimum_chrome_version` is 116 (was 111), because of the side panel.
+- Host access and content-script matches did not change.
+- The selection panel is now off until the user turns it on.
+- The native host is now also asked, on the user's click, to start, restart or
+  stop the local server, and to open the uninstall command in Terminal.
+- The Google sign-in for the Gmail import was removed. The import uses only a
+  Gmail app password.
+- `PRIVACY.md` now names the typed search text and the optional Venice API key.
+  The data categories below did not change.
+
+Before submitting 0.5.0, the product owner must confirm the data categories and
+certifications again. In the Dashboard, delete the `activeTab` justification
+and enter the `sidePanel`, `nativeMessaging`, `scripting`, host access, and
+single purpose texts from
+`listing.json`.
 
 ## 0.3.0 changes to revalidate (2026-11-25)
 

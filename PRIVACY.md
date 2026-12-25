@@ -2,7 +2,7 @@
 
 **Publisher:** INTMAX
 **Extension:** Mordred (Chrome Web Store item ID `hjdjaknfdfcmlndipbcoflplecpofdbl`)
-**Effective date:** 2026-11-25 (version 0.3.0)
+**Effective date:** 2026-12-25 (version 0.5.0)
 
 ## Summary
 
@@ -28,8 +28,11 @@ features you use:
 - **Personal communications.** Your chat with your Hermes agent. It also shows
   the conversations and mail that your Hermes agent has imported, when you
   search them or select text on a page.
-- **Website content.** Text you select on a page, which is sent to your Hermes
-  agent to find related results. The address of the current tab, attached to a
+- **Text you type.** Text you type in the search field is sent to your Hermes
+  agent to find related results or to translate it.
+- **Website content.** Text you select on a page, only if you turn the selection
+  panel on (it is off by default), which is sent to your Hermes agent to find
+  related results or to translate it. The address of the current tab, attached to a
   chat message only if you turn that setting on (it is off by default). The
   data a site sends in a Web3 request.
 - **Authentication information.**
@@ -39,6 +42,8 @@ features you use:
     data: for example a Gmail app password, or a Telegram phone number, login
     code and password. Mordred passes them to your Hermes agent and does not
     keep them.
+  - A Venice API key, if you choose to run the chat on a Venice model. Mordred
+    passes it to your Hermes agent and does not keep it.
 - **Financial information.** Wallet addresses, networks, transaction requests,
   and signature requests handled when you use the Web3 features. Private wallet
   signing keys stay on the Hermes side and are never packaged in, or exported
@@ -54,12 +59,13 @@ behavioral activity (clicks, keystrokes, mouse movement, or scroll).
   only with your Hermes agent and the site you are using.
 - The extension uses extension-scoped IndexedDB to keep these on your device:
   - your settings;
+  - which conversation you last had open;
   - the connection state for your agent(s), including the key described above;
   - per-site Web3 connection metadata (which origins you approved).
 - No wallet connection or signature is exposed to a site until **you explicitly
   approve** it in Mordred.
 - What your Hermes agent does with data, for example storing imported mail or
-  using an AI model you chose, is governed by the hermes-mordred software on
+  using an AI model you chose (such as a Venice model), is governed by the hermes-mordred software on
   your Mac. It is not part of this extension.
 
 ## Data sharing

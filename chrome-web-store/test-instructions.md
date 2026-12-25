@@ -7,7 +7,7 @@ the Dashboard immediately before submission.
 
 ## Reviewer prerequisites
 
-- Chromium browser supported by Chrome Web Store review.
+- Chrome 116 or later (the extension uses the side panel).
 - A Mac with Apple silicon where hermes-mordred is installed with
   `Mordred.pkg` (it registers the native host this extension uses), or a
   reachable hermes-mordred gateway whose address the reviewer can type.
@@ -16,14 +16,21 @@ the Dashboard immediately before submission.
 
 ## Draft test flow
 
-1. Install Mordred and open its toolbar popup.
-2. On the Mac with hermes-mordred, confirm that the popup connects by itself
-   and that the Mac shows a Touch ID approval with the same code as the popup.
-   Approve it. (Without the Mac, enter the gateway address in the popup.)
-3. Send a chat message and confirm that it receives a response.
-4. Open the search screen and search for a word in an imported conversation.
-5. On any web page, select a few words and confirm that the selection panel
-   opens with related results (or an empty result).
+1. Install Mordred and click its toolbar icon. The side panel opens.
+2. On the Mac with hermes-mordred, confirm that the side panel connects by
+   itself and that the Mac shows a Touch ID approval with the same code as the
+   side panel. Approve it. (Without the Mac, the side panel shows a download
+   button for the installer; choose "Already installed? Connect" to enter a
+   gateway address.)
+3. Start a new conversation from the header, send a message, and confirm that it
+   receives a response.
+4. On the home page, type a word from an imported conversation in the search
+   field and confirm that the results page opens. Type a sentence in another
+   language and confirm that its translation appears above the results.
+5. The selection panel is off by default. Turn it on with the switch in the side
+   panel's header; a short guide explains it. Then select a few words on any web
+   page and confirm that the selection panel opens with related results (or an
+   empty result).
 6. Open the approved Web3 test page, request a Mordred wallet connection, and
    confirm that Mordred shows an approval prompt before exposing the account.
 7. Submit a harmless test-network signing request and confirm that its details

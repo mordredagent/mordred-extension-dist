@@ -77,7 +77,10 @@ UNEXPECTED=$(find "$DIST_DIR" -type f ! \( \
   -name '*.css' -o \
   -name '*.html' -o \
   -name '*.json' -o \
-  -name '*.png' \
+  -name '*.png' -o \
+  -name '*.webp' -o \
+  -name '*.woff2' -o \
+  -path "$DIST_DIR/assets/*-OFL.txt" \
 \) -print)
 [ -z "$UNEXPECTED" ] || fail "unexpected file type in dist/: $UNEXPECTED"
 
@@ -95,6 +98,7 @@ function addReference(value) {
 
 addReference(manifest.background?.service_worker);
 addReference(manifest.action?.default_popup);
+addReference(manifest.side_panel?.default_path);
 Object.values(manifest.action?.default_icon || {}).forEach(addReference);
 Object.values(manifest.icons || {}).forEach(addReference);
 

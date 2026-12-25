@@ -24,8 +24,9 @@ The descriptive filenames are intentional. Their current roles are:
 | `dist/content-recall-panel.js` | Selection panel UI, injected on demand by the background worker via `chrome.scripting.executeScript` |
 | `dist/content-web3.js` | Isolated-world Web3 bridge |
 | `dist/injected-provider.js` | Main-world Web3 provider |
-| `dist/popup.html`, `dist/popup.js`, `dist/popup.css` | Popup application |
+| `dist/popup.html`, `dist/popup.js`, `dist/popup.css` | Side panel application (the file names are from the time when it was a popup) |
 | `dist/src/sign/index.html`, `dist/sign.js`, `dist/sign.css` | Wallet request approval window |
+| `dist/assets/` | Fonts, their license files, and pictures of the side panel |
 | `dist/icons/` | Browser extension icons |
 | `scripts/package-chrome-web-store.sh` | Validates and packages `dist/` for Chrome Web Store upload |
 | `chrome-web-store/` | Versioned Store listing values, review notes, and approved asset guidance |
@@ -66,13 +67,13 @@ For documentation-only changes, inspect the rendered Markdown and verify every
 path and command against the current bundle. For a distribution update, also:
 
 1. Parse `dist/manifest.json` and confirm its declared version.
-2. Verify that every script, popup, icon, and approval-window file referenced by
+2. Verify that every script, side panel, font, icon, and approval-window file referenced by
    the manifest or HTML exists.
 3. Confirm there are no source maps, source files, dependency directories, or
    unexpected untracked artifacts.
 4. Load `dist/` through the browser's **Load unpacked** flow and check for
    manifest or service-worker errors.
-5. Smoke-test the popup, the Hermes connection and approval, the selection
+5. Smoke-test the side panel, the Hermes connection and approval, the selection
    panel, and Web3 connection/signing when those areas changed.
 6. Review `git diff --stat`, `git diff`, and `git status --short` before commit.
 
