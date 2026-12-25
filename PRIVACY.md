@@ -35,12 +35,15 @@ features you use:
   related results or to translate it. The address of the current tab, attached to a
   chat message only if you turn that setting on (it is off by default). The
   data a site sends in a Web3 request.
+- **Personally identifiable information.** The email address or phone number you
+  type to let your Hermes agent import your mail or Telegram messages. Mordred
+  passes it to your Hermes agent and does not keep it.
 - **Authentication information.**
   - The key that lets your Hermes agent recognize this browser after you
     approved it on your Mac.
   - Sign-in details you type in Mordred to let your Hermes agent import your
-    data: for example a Gmail app password, or a Telegram phone number, login
-    code and password. Mordred passes them to your Hermes agent and does not
+    data: for example a Gmail app password, or a Telegram login code and
+    password. Mordred passes them to your Hermes agent and does not
     keep them.
   - A Venice API key, if you choose to run the chat on a Venice model. Mordred
     passes it to your Hermes agent and does not keep it.
@@ -49,8 +52,8 @@ features you use:
   signing keys stay on the Hermes side and are never packaged in, or exported
   by, the extension.
 
-Mordred does **not** collect your name, email address, physical address, age,
-government identifiers, health data, location/GPS, browsing history, or
+Mordred does **not** collect your name, physical address, age, government
+identifiers, health data, location/GPS, browsing history, or
 behavioral activity (clicks, keystrokes, mouse movement, or scroll).
 
 ## How data is used and stored

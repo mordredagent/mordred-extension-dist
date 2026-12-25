@@ -34,9 +34,12 @@ submission time:
 
 - Personal communications: Hermes chat, plus the imported conversations and
   mail that Hermes returns for a search or a selection.
+- Personally identifiable information: the email address or phone number typed
+  in the side panel for a mail or Telegram import. It is sealed and passed to
+  Hermes, not stored by the extension.
 - Authentication information: the browser's device key for Hermes, and the
   sign-in details typed in the side panel for an import (Gmail app password, Telegram
-  phone number, login code and password), and a Venice API key when the user
+  login code and password), and a Venice API key when the user
   runs the chat on a Venice model. These are sealed and passed to
   Hermes, not stored by the extension.
 - Financial and payment information: wallet addresses, networks, transaction
@@ -77,7 +80,9 @@ Compared with 0.4.1:
 - The Google sign-in for the Gmail import was removed. The import uses only a
   Gmail app password.
 - `PRIVACY.md` now names the typed search text and the optional Venice API key.
-  The data categories below did not change.
+- The data categories now include "Personally identifiable information", for
+  the email address and phone number typed for an import. The 0.4.1 answers did
+  not include it. `PRIVACY.md` now names both.
 
 Before submitting 0.5.0, the product owner must confirm the data categories and
 certifications again. In the Dashboard, delete the `activeTab` justification

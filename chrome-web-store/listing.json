@@ -47,13 +47,13 @@
     },
     "dataUsage": {
       "collected": [
+        "Personally identifiable information",
         "Financial and payment information",
         "Authentication information",
         "Personal communications",
         "Website content"
       ],
       "notCollected": [
-        "Personally identifiable information",
         "Health information",
         "Location",
         "Web history",
